@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+header {
+    background-color: #173b63;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 12px;
+}
+
+section {
+    background-color: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #173b63;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+nav {
+    background-color: #173b63;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+header h2 {
+    color: white;
+    font-size: 28px;
+}
+
+header h3 {
+    color: #dce6f1;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+header button {
+    background-color: white;
+    color: #173b63;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Card Styling */
+.card {
+    background-color: #f4f6f9;
+    padding: 25px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #173b63;
+}
+
+.card h3 {
+    color: #173b63;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+.card li {
+    margin: 8px 0;
+}
+
+/* Section Styling */
+section {
+    margin: 20px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #245786;
+    cursor: pointer;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Card Hover Effect */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Navigation Hover Effect */
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    background-color: #f4f6f9;
+}
+
+#contact a {
+    color: #173b63;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #d49b00;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #173b63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header h2 {
+        font-size: 22px;
+    }
+
+    header h3 {
+        font-size: 18px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 18px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
